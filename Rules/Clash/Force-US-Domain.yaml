@@ -3,7 +3,7 @@ payload:
   # DMIT，指定美国节点
   - DOMAIN-SUFFIX,dmit.io
   # VMISS，指定美国节点
-  #- DOMAIN-SUFFIX,vmiss.com
+  - DOMAIN-SUFFIX,vmiss.com
   # GreenCloud 绿云
   - DOMAIN-SUFFIX,greencloudvps.com
   - DOMAIN-SUFFIX,green.cloud
