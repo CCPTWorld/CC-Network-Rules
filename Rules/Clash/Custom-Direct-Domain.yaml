@@ -1,5 +1,9 @@
 # NAME: Custom-Direct-Domain
 payload:
+  # 0.工作生活
+   # Zipline 个人网盘/图床 via BERO 49o，大文件传输走直连
+  - DOMAIN-SUFFIX,file.5522666.xyz
+
   # 1.Steam 相关
     # Steam 游戏下载 CDN
   - DOMAIN-SUFFIX,steamcontent.com
