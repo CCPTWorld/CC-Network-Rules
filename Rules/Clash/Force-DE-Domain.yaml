@@ -1,0 +1,6 @@
+# NAME: Force-DE-Domain
+payload:
+  # 部署在德国的各种服务面板，强制走德国线路机
+  - DOMAIN-SUFFIX,ccpanel.5522666.xyz
+  - DOMAIN-SUFFIX,image.5522666.xyz
+  - DOMAIN-SUFFIX,web-de.5522666.xyz
