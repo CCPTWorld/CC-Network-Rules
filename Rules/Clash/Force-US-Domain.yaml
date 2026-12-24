@@ -32,3 +32,5 @@ payload:
   # LET 网站
   - DOMAIN-SUFFIX,lowendtalk.com
   - DOMAIN-SUFFIX,lowendbox.com
+  # 德国机上部署的面板
+  - DOMAIN-SUFFIX,web-de.5522666.xyz
